@@ -1,0 +1,56 @@
+序号,描述符名称,分子性质大类,是否入选最终10,source
+1,LogP,基础物理化学/脂溶性,否,"Wildman & Crippen, 1999 ，同SlogP"
+2,SLogP,基础物理化学/脂溶性,否,"Wildman & Crippen, 1999 "
+3,MW,基础物理化学/分子量,否,"Lipinski et al., 1997, 2001 "
+4,nHeavyAtom,基础物理化学/原子数,否,General molecular descriptor
+5,nHetero,基础物理化学/杂原子,否,
+6,HalogenCount,组成/卤素,是,
+7,RotatableBondCount,拓扑/柔性,否,"Veber et al., 2002"
+8,RingCount,拓扑/环系,否,General molecular descriptor
+9,NumAliphaticCarbocycles,拓扑/环系,是,
+10,NumAromaticCarbocycles,拓扑/环系,否,
+11,Kappa3,拓扑/连接性,否,"Kier, 1985"
+12,BalabanJ,拓扑/连接性,否,"Balaban, 1982"
+13,BertzCT,拓扑/复杂度,否,"Bertz, 1981"
+14,TPSA,极性/氢键,是,"Ertl et al., 2000 ; Veber et al., 2002 ; Wager et al., 2010 "
+15,HBD,极性/氢键,否,"Lipinski et al., 1997, 2001 "
+16,HBA,极性/氢键,否,
+17,NOCount,组成/杂原子,否,General molecular descriptor
+18,NHOHCount,极性/氢键,否,
+19,nValenceElectrons,基础物理化学/电子,否,
+20,QED,药物相似性,否,"Bickerton et al., 2012"
+21,PEOE_VSA1,电荷/表面积(VSA),否,"Labute, 2000"
+22,PEOE_VSA2,电荷/表面积(VSA),否,
+23,PEOE_VSA3,电荷/表面积(VSA),否,
+24,PEOE_VSA4,电荷/表面积(VSA),否,
+25,PEOE_VSA5,电荷/表面积(VSA),否,
+26,PEOE_VSA6,电荷/表面积(VSA),否,
+27,PEOE_VSA7,电荷/表面积(VSA),否,
+28,PEOE_VSA8,电荷/表面积(VSA),是,
+29,PEOE_VSA9,电荷/表面积(VSA),否,
+30,PEOE_VSA10,电荷/表面积(VSA),否,
+31,PEOE_VSA11,电荷/表面积(VSA),否,
+32,PEOE_VSA12,电荷/表面积(VSA),否,
+33,PEOE_VSA13,电荷/表面积(VSA),否,
+34,PEOE_VSA14,电荷/表面积(VSA),否,
+35,EState_VSA1,电拓扑/表面积,否,"Kier & Hall, 1990"
+36,EState_VSA2,电拓扑/表面积,否,
+37,EState_VSA3,电拓扑/表面积,否,
+38,EState_VSA4,电拓扑/表面积,否,
+39,EState_VSA5,电拓扑/表面积,否,
+40,EState_VSA6,电拓扑/表面积,否,
+41,EState_VSA7,电拓扑/表面积,否,
+42,EState_VSA8,电拓扑/表面积,否,
+43,EState_VSA9,电拓扑/表面积,否,
+44,EState_VSA10,电拓扑/表面积,否,
+45,EState_VSA11,电拓扑/表面积,否,
+46,SMR_VSA1,体积/疏水(VSA),是,"Labute, 2000"
+47,SMR_VSA2,体积/疏水(VSA),否,
+48,SMR_VSA3,体积/疏水(VSA),否,
+49,SMR_VSA4,体积/疏水(VSA),否,
+50,SMR_VSA5,体积/疏水(VSA),是,
+51,SMR_VSA6,体积/疏水(VSA),否,
+52,SMR_VSA7,体积/疏水(VSA),否,
+53,SMR_VSA8,体积/疏水(VSA),否,
+54,SMR_VSA9,体积/疏水(VSA),否,
+55,SMR_VSA10,体积/疏水(VSA),否,

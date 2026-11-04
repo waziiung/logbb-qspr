@@ -1,0 +1,39 @@
+# logBB QSPR — verified environment for reproducing all reported results
+# Verified on: 2026-10-25, Windows, Python 3.13.14 (see paper Section 2.6)
+# All numbers in the manuscript and the Supporting Information were produced under
+# exactly these versions; xgboost in particular had no upper bound previously.
+#
+# IMPORTANT: these versions are required for *complete* reproduction. A lighter
+# environment (Python 3.11 / xgboost 3.2.0) runs the formula self-test, the
+# S8/S9/S10 builder and the structure audit, but under xgboost 3.2.0 the XGBoost
+# row of Table 3 comes out as R2 = 0.5019 instead of 0.5288 (-0.027), and the
+# EBM row cannot be run without `interpret`. See "Known limitations" in README.md
+# and check your own environment with analysis/verify_xgb_version_sensitivity.py.
+python==3.13.14
+
+numpy==2.5.1
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.0
+xgboost==3.4.0
+interpret==0.7.8        # Explainable Boosting Machine
+shap==0.52.0
+matplotlib==3.11.1
+joblib==1.5.3
+
+# --- Descriptor computation / cheminformatics (not exercised in the final pipeline) ---
+rdkit==2024.9.6
+mordred==1.2.0          # install with --no-deps to avoid numpy 2.x conflicts
+statsmodels==0.14.4
+seaborn==0.13.2
+pubchempy==1.0.4
+
+# ---------------------------------------------------------------------------
+# Notes
+# * The main pipeline (top10_pipeline.py) and the sensitivity analysis
+#   (analysis/sensitivity_compliant_pool.py) are deterministic: every random
+#   seed is fixed (random_state=42), and three consecutive runs reproduce the
+#   selected features, coefficients and metrics bit-for-bit.
+# * Re-running with a different xgboost major version may change the XGBoost
+#   row of Table 3 by ~0.02-0.03 in R2; the closed-form formula and the EBM
+#   rows do not depend on xgboost.

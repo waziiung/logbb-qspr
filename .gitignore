@@ -1,0 +1,27 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Generated figures and reports (all regenerable from the scripts)
+*.png
+*.svg
+*.pdf
+*.html
+*.log
+
+# Office documents (not part of a code release)
+*.docx
+*.doc
+~$*
+
+# Exploratory modelling routes kept outside this release
+_exploratory_archive/
+archive/
+_archive/
+*.bak
+*.bak_*

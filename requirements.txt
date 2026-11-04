@@ -1,0 +1,12 @@
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+xgboost>=1.7
+shap>=0.42
+matplotlib>=3.7
+seaborn>=0.12
+scipy>=1.10
+statsmodels>=0.14
+rdkit>=2023.3            # 分子解析 + 2D 描述符（~200 个）
+mordred>=1.2             # 更多描述符（~1800 个），与 numpy 2.x 用 --no-deps 安装
+pubchempy>=1.0           # 可选，仅当需要从化合物名查 SMILES 时用
