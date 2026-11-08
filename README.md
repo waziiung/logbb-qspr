@@ -165,6 +165,12 @@ sensitivity test set has n = 81 instead of 86.
 it recomputes all 86 test predictions from `Table_S4_piecewise_weights.csv`
 alone, with no dependency on the training code.
 
+The predictor maps missing and out-of-training-range values to the shared
+'missing / outside training range' weight in Table S4 (no imputation, no
+clipping, no global default) and returns only a numeric prediction. It does
+not flag these cases; check descriptor coverage and the applicability domain
+before interpreting a result.
+
 ---
 
 ## 5. Data availability
